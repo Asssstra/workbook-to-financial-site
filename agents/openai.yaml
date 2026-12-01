@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel 财务模型搭网页"
+  short_description: "先读 Excel 和询问展示重点，再搭建可追溯的财务网页"
+  default_prompt: "用 $workbook-to-financial-site 读取我上传的 Excel 财务底稿，先问我想重点看什么，再搭建本地预览网页。"
